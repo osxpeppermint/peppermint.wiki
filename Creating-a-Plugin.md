@@ -34,6 +34,8 @@ Generally, you have to follow this folder structure:
 - *If your plugin is a JavaScript plugin, script.coffee becomes `script.js`. While, if it's Babel/ES6 (new Generation JavaScript), it becomes `script.babel`.*
 - *Obviously, any additional files can be added (e.g. as in the case of Preview-based plugins)*
 
+------
+
 ### The description file
 
 Or... a basic `info.json`:
@@ -52,7 +54,7 @@ Or... a basic `info.json`:
 
 ##### Note
 
-*The only *required* options are: 
+*The only required options are: 
 - name (the name of the class/function as described in `script.js`) 
 - scope" (= the Spec/Language it is to be attached to. E.g. "C++", "JavaScript", "HTML", or "Global" for Spec-independent plugins).*
 
@@ -132,6 +134,8 @@ class MyPlugin extends $Plugin {
     }
 }      
 ```
+
+-----
 
 ### Testing & Running your Plugin
 
