@@ -13,7 +13,7 @@ Peppermint plugins can be written:
 
 ##### Note
 
-*As you may notice if you have a look into the ["official" plugins' source](https://github.com/osxpeppermint/peppermint-specs), all of the plugins are written in CoffeeScript. But it's purely a matter of taste. If you personally, don't let that discourage you: Plugins can be written very easily in pure JavaScript too. ;-)*
+*As you may notice if you have a look into the ["official" plugins' source](https://github.com/osxpeppermint/peppermint-specs), all of the plugins are written in CoffeeScript. But it's purely a matter of taste. If you personally don't like (or simply prefer straight JavaScript), don't let that discourage you: Plugins can be written very easily in pure JavaScript too. ;-)*
 
 ### Where do I start?
 
