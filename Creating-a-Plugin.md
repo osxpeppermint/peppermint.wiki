@@ -39,15 +39,15 @@ Generally, you have to follow this folder structure:
 Or... a basic `info.json`:
 
 ```json
-    {
-        "name"          : "MyPlugin",
-        "category"      : "",
-        "author"        : "",
-        "author_email"  : "",
-        "last_update"   : "",
-        "shortcut"      : "",
-        "scope"         : "Global"
-    }
+{
+    "name"          : "MyPlugin",
+    "category"      : "",
+    "author"        : "",
+    "author_email"  : "",
+    "last_update"   : "",
+    "shortcut"      : "",
+    "scope"         : "Global"
+}    
 ```
 
 The only *required* options are: "name" (the name of the class/function as described in `script.js`) and "scope" (= the Spec/Language it is to be attached to. E.g. "C++", "JavaScript", "HTML", or "Global" for Spec-independent plugins).
@@ -57,21 +57,22 @@ The only *required* options are: "name" (the name of the class/function as descr
 or... the *absolute minimum* `script.coffee`:
 
 ```coffee
-      class MyPlugin extends $Plugin
-            init:->
-                  # Initialisation code to be executed once
-                  # the first time the plugin runs
+class MyPlugin extends $Plugin
 
-            run:->
-                  # This is the core function
-       
-                  # Code to be executed, every time the user
-                  # "runs" the plugin
+    init:->
+        # Initialisation code to be executed once
+	# the first time the plugin runs
 
-            halt:->
-                  # Termination/cleanup code to be executed
-                  # when the plugin is terminated manually
-                  # or a different plugin is executed
+    run:->
+        # This is the core function
+
+        # Code to be executed, every time the user
+        # "runs" the plugin
+
+    halt:->
+        # Termination/cleanup code to be executed
+        # when the plugin is terminated manually
+        # or a different plugin is executed
 ```
 
 ### Writing the plugin (in JavaScript)
@@ -79,25 +80,26 @@ or... the *absolute minimum* `script.coffee`:
 or... the *absolute minimum* `script.js`:
 
 ```javascript
-      function MyPlugin() {
-            this.init = function() {
-                  // Initialisation code to be executed once
-                  // the first time the plugin runs
-            }
+function MyPlugin() {
 
-            this.run = function() {
-                  // This is the core function
-       
-                  // Code to be executed, every time the user
-                  // "runs" the plugin
-            }
+    this.init = function() {
+        // Initialisation code to be executed once
+        // the first time the plugin runs
+    }
 
-            this.halt = function() {
-                  // Termination/cleanup code to be executed
-                  // when the plugin is terminated manually
-                  // or a different plugin is executed
-            }
-      }
+    this.run = function() {
+        // This is the core function
+
+        // Code to be executed, every time the user
+        // "runs" the plugin
+    }
+
+    this.halt = function() {
+        // Termination/cleanup code to be executed
+        // when the plugin is terminated manually
+        // or a different plugin is executed
+    }
+}
 ```
 
 ### Writing the plugin (in [ES6/Babel](https://babeljs.io))
@@ -105,25 +107,26 @@ or... the *absolute minimum* `script.js`:
 or... the *absolute minimum* `script.babel`:
 
 ```javascript
-      class MyPlugin extends $Plugin {
-            init() {
-                  // Initialisation code to be executed once
-                  // the first time the plugin runs
-            }
+class MyPlugin extends $Plugin {
 
-            run() {
-                  // This is the core function
-       
-                  // Code to be executed, every time the user
-                  // "runs" the plugin
-            }
+    init() {
+        // Initialisation code to be executed once
+        // the first time the plugin runs
+    }
 
-            halt() {
-                  // Termination/cleanup code to be executed
-                  // when the plugin is terminated manually
-                  // or a different plugin is executed
-            }
-      }
+    run() {
+        // This is the core function
+
+        // Code to be executed, every time the user
+        // "runs" the plugin
+    }
+
+    halt() {
+        // Termination/cleanup code to be executed
+        // when the plugin is terminated manually
+        // or a different plugin is executed
+    }
+}      
 ```
 
 ### Testing & Running your Plugin
