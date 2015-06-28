@@ -56,7 +56,7 @@ Or... a basic `info.json`:
 
 *The only required options are:*
 - *'name' (the name of the class/function as described in `script.js`)*
-- *'scope' (= the Spec/Language it is to be attached to. E.g. "C++", "JavaScript", "HTML", or "Global" for Spec-independent plugins).*
+- *'scope' (the Spec/Language it is to be attached to. E.g. "C++", "JavaScript", "HTML", or "Global" for Spec-independent plugins).*
 
 ### Writing the plugin (in [CoffeeScript](http://coffeescript.org))
 
