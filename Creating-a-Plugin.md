@@ -7,9 +7,13 @@
 
 Peppermint plugins can be written:
 
-- CoffeeScript (this is the preferred one; though still a matter of taste)
+- CoffeeScript
 - JavaScript
 - ES6/Babel (*experimental*)
+
+##### Note
+
+*As you may notice if you have a look into the ["official" plugins' source](https://github.com/osxpeppermint/peppermint-specs), all of the plugins are written in CoffeeScript. But it's purely a matter of taste. If you personally, don't let that discourage you: Plugins can be written very easily in pure JavaScript too. ;-)*
 
 ### Where do I start?
 
@@ -48,7 +52,7 @@ Or... a basic `info.json`:
 
 The only *required* options are: "name" (the name of the class/function as described in `script.js`) and "scope" (= the Spec/Language it is to be attached to. E.g. "C++", "JavaScript", "HTML", or "Global" for Spec-independent plugins).
 
-### Writing the plugin (in CoffeeScript)
+### Writing the plugin (in [CoffeeScript](http://coffeescript.org))
 
 or... the *absolute minimum* `script.coffee`:
 
@@ -89,6 +93,32 @@ or... the *absolute minimum* `script.js`:
             }
 
             this.halt = function() {
+                  // Termination/cleanup code to be executed
+                  // when the plugin is terminated manually
+                  // or a different plugin is executed
+            }
+      }
+```
+
+### Writing the plugin (in [ES6/Babel](https://babeljs.io))
+
+or... the *absolute minimum* `script.babel`:
+
+```javascript
+      class MyPlugin extends $Plugin {
+            init() {
+                  // Initialisation code to be executed once
+                  // the first time the plugin runs
+            }
+
+            run() {
+                  // This is the core function
+       
+                  // Code to be executed, every time the user
+                  // "runs" the plugin
+            }
+
+            halt() {
                   // Termination/cleanup code to be executed
                   // when the plugin is terminated manually
                   // or a different plugin is executed
