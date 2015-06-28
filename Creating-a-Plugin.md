@@ -24,6 +24,8 @@ Generally, you have to follow this folder structure:
 -------[ info.json ]  
 -------[ script.coffee ]  
 
+##### Notes
+
 - *"My Plugin Title" is the title of the plugin as shown in the Tools menu.*
 - *If your plugin is a JavaScript plugin, script.coffee becomes `script.js`. While, if it's Babel/ES6 (new Generation JavaScript), it becomes `script.babel`.*
 - *Obviously, any additional files can be added (e.g. as in the case of Preview-based plugins)*
