@@ -16,7 +16,7 @@ Peppermint plugins can be written:
 All you have to do is:
 
 - create a folder with your Plugin's title and the extension `.ppPlugin`
-- create 2 blank files in there: `info.json` and `script.coffee` (or `script.js` - if you choose JavaScript)
+- create 2 blank files in there: `info.json` and `script.coffee`
 
 Generally, you have to follow this folder structure:
 
@@ -25,7 +25,7 @@ Generally, you have to follow this folder structure:
 -------[ script.coffee ]  
 
 - *"My Plugin Title" is the title of the plugin as shown in the Tools menu.*
-- If your plugin is a JavaScript plugin, the script.coffee becomes `script.js`. While, if it's Babel/ES6 (new Generation JavaScript), it becomes `script.babel`.
+- If your plugin is a JavaScript plugin, script.coffee becomes `script.js`. While, if it's Babel/ES6 (new Generation JavaScript), it becomes `script.babel`.
 - *Obviously, any additional files can be added (e.g. as in the case of Preview-based plugins)*
 
 ### The description file
