@@ -20,15 +20,18 @@ All you have to do is:
 
 Generally, you have to follow this folder structure:
 
---[ My Plugin Title.ppPlugin ]
--------[ info.json ]
--------[ script.js ]
+--[ My Plugin Title.ppPlugin ]   
+-------[ info.json ]  
+-------[ script.js ]  
 
 - *"My Plugin Title" is the title of the plugin as shown in the Tools menu.*
 - *Obviously, any additional files can be added (e.g. as in the case of Preview-based plugins)*
 
-### The description file (info.json)
+### The description file
 
+Or... a basic `info.json`:
+
+```json
     {
         "name"          : "MyPlugin",
         "category"      : "",
@@ -38,13 +41,15 @@ Generally, you have to follow this folder structure:
         "shortcut"      : "",
         "scope"         : "Global"
     }
+```
 
 The only *required* options are: "name" (the name of the class/function as described in `script.js`) and "scope" (= the Spec/Language it is to be attached to. E.g. "C++", "JavaScript", "HTML", or "Global" for Spec-independent plugins).
 
 ### Writing the plugin (in CoffeeScript)
 
-or... the *absolute minimum* `script.coffee`
+or... the *absolute minimum* `script.coffee`:
 
+```coffee
       class MyPlugin extends $Plugin
             init:->
                   # Initialisation code to be executed once
@@ -60,12 +65,13 @@ or... the *absolute minimum* `script.coffee`
                   # Termination/cleanup code to be executed
                   # when the plugin is terminated manually
                   # or a different plugin is executed
-
+```
 
 ### Writing the plugin (in JavaScript)
 
-or... the *absolute minimum* `script.js`
+or... the *absolute minimum* `script.js`:
 
+```javascript
       function MyPlugin() {
             this.init = function() {
                   // Initialisation code to be executed once
@@ -85,3 +91,19 @@ or... the *absolute minimum* `script.js`
                   // or a different plugin is executed
             }
       }
+```
+
+### Testing & Running your Plugin
+
+Before trying it out, the most appropriate way is to "Install" your Plugin.
+
+To do so, just go to Peppermint > Extension Manager > Plugins, click on the "+" icon and select your .ppPlugin bundle from the disk. 
+
+Then, and once the appropriate spec (if any - as shown in the `info.json` file) is selected, you will notice it under the main Tools menu (or in the little "cog" menu in the Status Bar).
+
+An easier (though still *experimental*) way of "testing" your Plugins, is:
+- open your .ppPlugin folder from within Peppermint
+- go to your Workspace, where the folder is
+- right-click on it
+- select Plugin > Debug (Yep, the plugin has been automatically recognized as such)
+- have fun!
