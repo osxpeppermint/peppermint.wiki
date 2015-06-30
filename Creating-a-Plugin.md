@@ -1,7 +1,7 @@
 ### What is a Plugin?
 
 - the easiest way to extend Peppermint's core functionalities and make it fit your own needs
-- a tool that runs on-demand (the user have to trigger it, by executing it) and sits on the Tools menu
+- a tool that runs on-demand (the user has to trigger it, by executing it) and sits on the Tools menu
 
 ### What languages to use?
 
